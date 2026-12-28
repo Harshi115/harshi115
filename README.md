@@ -55,12 +55,18 @@ Engineered "Siphra," a multilingual Python voice assistant.
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [**QUICK AI Platform**](https://github.com/Harshi115/QUICK-AI-full-stack) | AI suite: article, image, resume & background tools |
-| [**VISTA**](https://github.com/Harshi115/VISTA) | Voice + image search with 5-language translation |
-| [**Movie Recommender**](https://github.com/Harshi115/movie-recommendation-system) | Cosine similarity recommendation engine |
-| [**Photobooth**](https://github.com/Harshi115/photobooth) | Fun browser-based photobooth with live filters |
+| Project | What I built | Try it |
+|---|---|---|
+| [**QUICK AI Platform**](https://github.com/Harshi115/QUICK-AI-full-stack) | Full-stack AI productivity suite with articles, images, resume and background tools | [Live demo](https://quick-ai-full-stack-4aae.vercel.app/) |
+| [**CineScope**](https://github.com/Harshi115/movie-recommendation-system) | TF-IDF movie recommendations across 4,800 titles, movie comparison, diverse discovery and watchlist import/export | [Live demo](https://movie-recommendation-system-yrehjy4lkuawzedbt2icug.streamlit.app/) |
+| [**VISTA**](https://github.com/Harshi115/VISTA) | Multimodal assistant with voice, image search and a local phrase translator | Source code |
+| [**Photobooth**](https://github.com/Harshi115/photobooth) | Browser-based photo booth with live filters | [Live demo](https://harshi115.github.io/photobooth/) |
+| [**Nova AI Agent**](https://github.com/Harshi115/Nova-agent) | AI agent project with a web interface | [Live demo](https://unrivaled-monstera-6eca17.netlify.app/) |
+| [**Employee Management System**](https://github.com/Harshi115/Employee-Management-System) | Spring Boot REST API and React CRUD application | Source code |
+
+[Explore all projects and technologies in my portfolio](https://harshi115-github-io.vercel.app/#portfolio).
+
+CineScope's automated regression checks: [![Movie recommendation tests](https://github.com/Harshi115/movie-recommendation-system/actions/workflows/tests.yml/badge.svg)](https://github.com/Harshi115/movie-recommendation-system/actions/workflows/tests.yml)
 
 ---
 
