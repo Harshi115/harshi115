@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="heading description">
+  <title id="heading">Harshita Chaturvedi — software engineer and full-stack developer</title>
+  <desc id="description">A midnight blue developer profile header with an oversized name and a mint and violet orbital monogram. Small lights orbit the monogram.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10182b"/><stop offset=".55" stop-color="#0d1826"/><stop offset="1" stop-color="#10283a"/>
+    </linearGradient>
+    <radialGradient id="aura"><stop stop-color="#79f2bc" stop-opacity=".23"/><stop offset="1" stop-color="#79f2bc" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop stop-color="#aa87fb" stop-opacity=".2"/><stop offset="1" stop-color="#aa87fb" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#a7f3d0"/><stop offset="1" stop-color="#b7a2ff"/></linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26374b"/><stop offset=".7" stop-color="#102233"/><stop offset="1" stop-color="#274753"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9a7ff"/><stop offset=".55" stop-color="#557783"/><stop offset="1" stop-color="#7bf5b9"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#bac7e2" stroke-opacity=".07"/></pattern>
+    <clipPath id="clip"><rect width="1120" height="300" rx="18"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1120" height="300" fill="url(#background)"/>
+    <rect width="1120" height="300" fill="url(#grid)"/>
+    <circle cx="925" cy="150" r="255" fill="url(#aura)"/>
+    <circle cx="560" cy="-90" r="360" fill="url(#violet)"/>
+    <path d="M0 299L300 226 465 300M735 0L936 84 1120 28" fill="none" stroke="#738ba6" stroke-opacity=".12"/>
+    <rect x="16" y="16" width="1088" height="268" rx="12" fill="none" stroke="#94a6b8" stroke-opacity=".23"/>
+    <path d="M16 48V28Q16 16 28 16H93M1027 284H1092Q1104 284 1104 272V252" stroke="#8ae6bf" stroke-width="2" stroke-opacity=".7" fill="none"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <circle cx="59" cy="62" r="4.5" fill="#8ef6bc"/>
+      <circle class="motion" cx="59" cy="62" r="7.5" fill="none" stroke="#8ef6bc" stroke-width="1.2">
+        <animate attributeName="r" values="6;13;6" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".8;0;.8" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="77" y="67" font-size="15" font-weight="600" letter-spacing="1.2" fill="#b9e6d6">HELLO, I'M</text>
+      <text x="53" y="132" font-size="55" font-weight="750" letter-spacing="-1.6" fill="#f6f7fb">Harshita Chaturvedi<tspan fill="#91f3ba">.</tspan></text>
+      <text x="55" y="178" font-size="24" font-weight="600" fill="url(#accent)">Software Engineer / Full-Stack Developer</text>
+      <text x="56" y="211" font-size="17" fill="#bac8d9">Building web products, headless commerce and intelligent tools.</text>
+      <g font-size="13" font-weight="600">
+        <rect x="55" y="242" width="140" height="30" rx="15" fill="#1b3438" stroke="#477668"/>
+        <text x="125" y="261" text-anchor="middle" fill="#b6f4d8">React / Next.js</text>
+        <rect x="206" y="242" width="156" height="30" rx="15" fill="#292942" stroke="#65588e"/>
+        <text x="284" y="261" text-anchor="middle" fill="#d3c8ff">Node.js / APIs</text>
+        <rect x="373" y="242" width="145" height="30" rx="15" fill="#1b3438" stroke="#477668"/>
+        <text x="445.5" y="261" text-anchor="middle" fill="#b6f4d8">AI / ML</text>
+      </g>
+    </g>
+    <g transform="translate(900 150)">
+      <circle r="117" fill="none" stroke="#8af3ca" stroke-opacity=".13" stroke-dasharray="2 7"/>
+      <ellipse rx="147" ry="88" fill="none" stroke="#8f9fbc" stroke-opacity=".28" transform="rotate(-28)"/>
+      <ellipse rx="147" ry="88" fill="none" stroke="#9fbcde" stroke-opacity=".24" transform="rotate(28)"/>
+      <circle r="99" fill="none" stroke="#c3a9fb" stroke-opacity=".17"/>
+      <g transform="rotate(-12)">
+        <rect x="-85" y="-72" width="173" height="164" rx="33" fill="#050c18" stroke="#516b7c" stroke-opacity=".7"/>
+        <rect x="-90" y="-82" width="173" height="164" rx="32" fill="url(#plate)" stroke="url(#rim)" stroke-width="1.8"/>
+        <rect x="-82" y="-74" width="157" height="148" rx="26" fill="none" stroke="#d4e4f5" stroke-opacity=".14"/>
+        <circle cx="-3.5" cy="0" r="60" fill="#112334" stroke="url(#rim)" stroke-width="3"/>
+        <circle cx="-3.5" cy="0" r="53" fill="none" stroke="#718e9f" stroke-opacity=".19"/>
+        <text x="-5" y="18" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="800" text-anchor="middle" fill="#f0fbf5">hc<tspan fill="#89f0b5">.</tspan></text>
+      </g>
+      <g class="motion">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="17s" repeatCount="indefinite"/>
+        <circle cx="117" cy="0" r="8" fill="#8af3bf" opacity=".13"/><circle cx="117" cy="0" r="3.8" fill="#afffce"/>
+        <circle cx="-117" cy="0" r="6" fill="#c5b3fb" opacity=".18"/><circle cx="-117" cy="0" r="3" fill="#cbb7ff"/>
+      </g>
+      <g class="motion" opacity=".9">
+        <animateTransform attributeName="transform" type="rotate" from="160" to="-200" dur="25s" repeatCount="indefinite"/>
+        <circle cx="99" cy="0" r="3.5" fill="#b8c7ff"/>
+      </g>
+      <g transform="translate(-148 -75) rotate(-10)">
+        <rect x="-21" y="-21" width="42" height="42" rx="10" fill="#213c43" stroke="#608b80"/>
+        <text x="0" y="6" font-family="monospace" font-size="17" font-weight="bold" text-anchor="middle" fill="#aff2d0">&lt;/&gt;</text>
+      </g>
+      <g transform="translate(143 76) rotate(12)">
+        <rect x="-21" y="-21" width="42" height="42" rx="10" fill="#292c47" stroke="#8174b6"/>
+        <text x="0" y="6" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle" fill="#ded3ff">{ }</text>
+      </g>
+      <path d="M154 -91l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="#b6f4d8"/>
+      <path d="M-146 80l1.5 5.5 5.5 1.5-5.5 1.5-1.5 5.5-1.5-5.5-5.5-1.5 5.5-1.5z" fill="#b7a4ff"/>
+    </g>
+  </g>
+</svg>
